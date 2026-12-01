@@ -1,0 +1,131 @@
+
+/* Basic Styling */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f2f5fa;
+}
+
+/* Header */
+
+header {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: blue;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+/* Home Section */
+
+.home {
+    background-color: lightblue;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.home h2 {
+    font-size: 32px;
+}
+
+.button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* All Sections */
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Course Cards */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px gray;
+}
+
+.box:hover {
+    background-color: lightblue;
+}
+
+/* Contact Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 12px;
+}
+
+/* Button */
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Tablet and Mobile */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .home h2 {
+        font-size: 24px;
+    }
+}
+
+
